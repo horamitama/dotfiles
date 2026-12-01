@@ -14,7 +14,7 @@ alias kn kubens
 alias ks kustomize
 alias ls "ls -a"
 alias tf "terraform"
-alias bastion-prod='gcloud compute ssh st-bastion-prod --zone=asia-east1-a --tunnel-through-iap -- -L 33306:172.21.96.18:3306'
+alias csauth-prod 'cloud-sql-proxy sitest-147004:asia-east1:sitest-db-prod-80 --port 13306'
 
 # Prompt options
 set -g theme_nerd_fonts yes
